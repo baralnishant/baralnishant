@@ -26,6 +26,15 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
+### 📂 Featured projects
+
+| Project | What it does | Tools |
+|---|---|---|
+| [Retail Sales Analysis](https://github.com/baralnishant/business-analytics-projects/tree/main/01-retail-sales-analysis) | Found that 40%+ discounts lost money and recommended a 25% discount cap | SQL, pandas, matplotlib |
+| [Customer Churn Prediction](https://github.com/baralnishant/business-analytics-projects/tree/main/02-customer-churn-prediction) | Model that catches 76% of customers who cancel and flags $377K in revenue at risk | scikit-learn, logistic regression |
+| [Customer Segmentation (RFM)](https://github.com/baralnishant/business-analytics-projects/tree/main/03-customer-segmentation-rfm) | Showed 25% of customers bring in 63% of revenue, with a marketing plan per segment | RFM, K-Means |
+| [Guess the Soccer Player](https://github.com/baralnishant/guess-soccer-player) ⚽ | Browser trivia game: guess the footballer from clues. [**Play it →**](https://baralnishant.github.io/guess-soccer-player/) | HTML, CSS, JavaScript |
+
 ### 📈 GitHub stats
 
 <p align="center">
