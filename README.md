@@ -1,0 +1,44 @@
+<h1 align="center">Hi, I'm Nishant 👋</h1>
+<h3 align="center">Business Analytics student at Avila University</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=baralnishant&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+</p>
+
+---
+
+### 🎓 About me
+
+- 📊 Studying **Business Analytics** at **Avila University** (Kansas City, MO)
+- 🔍 Interested in turning data into clear business decisions
+- 🌱 Currently learning data analysis, visualization, and coding
+- 🤝 Open to internships, class projects, and collaboration
+
+### 🛠️ Tools & technologies
+
+<p>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
+  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+### 📈 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=baralnishant&show_icons=true&count_private=true&theme=default&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=baralnishant&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=baralnishant&layout=compact&hide_border=true" alt="Top languages" />
+</p>
+
+### 📫 Connect with me
+
+<p>
+  <a href="https://github.com/baralnishant"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
