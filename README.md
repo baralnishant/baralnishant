@@ -49,5 +49,9 @@
 ### 📫 Connect with me
 
 <p>
+  <a href="https://www.linkedin.com/in/nishant-baral-96576a23b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/baralnishant"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://baralnishant.github.io/guess-soccer-player/"><img src="https://img.shields.io/badge/Play_my_game-2E7D32?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play my game" /></a>
 </p>
+
+💼 Let's connect on [LinkedIn](https://www.linkedin.com/in/nishant-baral-96576a23b/), I'm happy to talk about data, analytics, or internship opportunities.
